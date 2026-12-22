@@ -2,7 +2,7 @@
 from fastapi import FastAPI
 
 from database import Base, engine
-from models import student, course
+from models import student
 from routers import student as student_router
 
 app = FastAPI(
