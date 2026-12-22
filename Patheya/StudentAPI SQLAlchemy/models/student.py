@@ -13,5 +13,3 @@ class Student(Base):
     name: Mapped[str] = mapped_column(String(100),nullable=False)
 
     age: Mapped[int] = mapped_column(Integer,nullable=False)
-
-    course: Mapped[str] = mapped_column(String(100),nullable=False)
